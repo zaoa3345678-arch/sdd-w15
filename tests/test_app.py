@@ -18,6 +18,7 @@ def test_on_click_shows_cards(monkeypatch):
     assert "什麼是分層架構？" in output
     assert "把程式依職責分層。" in output
 
+# output1 is not defined.
 
 def test_on_click_without_key_shows_message(monkeypatch):
     """沒有 key：畫面要顯示錯誤訊息，而不是讓程式當掉。"""
