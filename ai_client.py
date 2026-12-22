@@ -17,7 +17,7 @@ def make_groq_ask(model=MODEL, max_retries=2):
     load_dotenv()
     key = os.environ.get("GROQ_API_KEY")
     if not key:
-        raise RuntimeError("找不到 GROQ_API_KEY，請建立 .env")
+        raise RuntimeError("找不到 GROQ_API_KEY，請產生 .env 檔案")
 
     from groq import Groq
     client = Groq(api_key=key)
