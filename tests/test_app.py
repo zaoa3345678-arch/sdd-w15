@@ -16,7 +16,7 @@ def test_on_click_shows_cards(monkeypatch):
 
     assert output.startswith("【完成】")
     assert "什麼是分層架構？" in output
-    assert "把程式依職責分層。" in output
+    assert "把程式依職責分層。" in output1
 
 
 def test_on_click_without_key_shows_message(monkeypatch):
