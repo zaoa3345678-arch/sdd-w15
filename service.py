@@ -15,7 +15,7 @@ def _result(ok, message, cards=None):
 def build_prompt(notes, level, n=CARD_COUNT):
     """組出給 AI 的指令：要包含難度、張數與回覆格式。"""
     return (
-        f"你是大學課程的助教。請根據下面的課堂筆記，出 {n} 張「{level}」難度的複習卡片。\n"
+        f"你是大學課程的教學助教。請根據下面的課堂筆記，出 {n} 張「{level}」難度的複習卡片。\n"
         "每張卡片用兩行回覆：第一行以「Q: 」開頭寫問題，第二行以「A: 」開頭寫答案。\n"
         "卡片之間空一行，不要寫其他說明。\n\n"
         f"筆記：\n{notes}"
